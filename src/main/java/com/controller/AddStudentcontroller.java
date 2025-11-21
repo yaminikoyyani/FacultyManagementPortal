@@ -16,7 +16,7 @@ public class AddStudentcontroller extends HttpServlet {
 
 	protected void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-
+        System.out.println("hii heloo checking !!!");
 		String name = request.getParameter("name");
 		String roll = request.getParameter("roll_no");
 		String dept = request.getParameter("department");
